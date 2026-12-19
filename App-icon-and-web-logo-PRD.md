@@ -1,5 +1,7 @@
 # PRD: App icon and web logo
 
+**Design:** [To-do app design: web and iOS](https://claude.ai/artifact/7iUZCWuKoQ67wizassdQYc). See the screens "Web: logo", "iPhone: app icon" and "Web: logo and tab icon". The link opens only for people the design is shared with, so the requirements below also describe it in words.
+
 ## Problem
 The iPhone app has no icon, so it shows a blank placeholder on the home screen. The web app has no logo and no icon in the browser tab. Both are hard to spot, and nothing shows that they are the same product.
 
