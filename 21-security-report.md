@@ -1,9 +1,9 @@
 # Security check for #21
 
-Round 1 · run: job 188 · 2026-12-20T00:01:05Z
+Round 2 · run: job 193 · 2026-12-20T00:10:42Z
 
 Findings: 1 Important
 
 | Severity | Source | Where | Requirement | Finding |
 |---|---|---|---|---|
-| Important | `security review` | `relay-pilot-backend/server.go:191` | `R12` | `Authorization: the new DELETE /groups/{id} (and DELETE /todos/{id}, line 145) never checks the caller, while main.go listens on all interfaces; anyone who can reach port 8090 can count through the sequential ids and permanently delete every group and task.` |
+| Important | `security review` | `relay-pilot-backend/server.go:191` | `R12` | `Missing caller check: DELETE (also line 145) accepts any Host header and there is no login, so a web page using DNS rebinding to 127.0.0.1:8090 can delete all groups and tasks from the user's browser, bypassing the loopback-only limit.` |
