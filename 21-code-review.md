@@ -1,10 +1,10 @@
 # Code review for #21
 
-Round 1 · run: job 187 · 2026-12-20T00:00:05Z
+Round 2 · run: job 192 · 2026-12-20T00:09:39Z
 
 Findings: 2 Minor
 
 | Severity | Source | Where | Requirement | Finding |
 |---|---|---|---|---|
-| Minor | `code review` | `relay-pilot-ios/TodoApp/TodoListModel.swift:324` | `R20` | `isBusy(.group) also counts a task delete in flight, so the group's trash silently does nothing while one of its tasks is being deleted; R20 blocks it only for a complete or save and says other items still work (the README documents the wider block).` |
-| Minor | `code review` | `relay-pilot/src/App.tsx:75` | `R10` | `Deleting a group does not clear an open 'A group with this name already exists' message in NewGroupForm, so after the clashing group is deleted the false error stays until the text changes or the form is submitted again.` |
+| Minor | `code review` | `relay-pilot-backend/main.go:14` | `R27` | `The server now binds to 127.0.0.1 only, which this spec does not ask for: other devices (a real iPhone via API_BASE_URL) can no longer reach it, and signed-off AC17 and security test expectations changed though no delete rule made them impossible.` |
+| Minor | `code review` | `relay-pilot/src/App.tsx:75` | `R10` | `Deleting a group does not clear a 'name already exists' error already showing under the New group or rename field, so the message stays although the name is free, until the text changes or is submitted again.` |
