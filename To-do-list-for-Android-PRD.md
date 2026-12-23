@@ -1,5 +1,7 @@
 # PRD: To-do list for Android
 
+**Design:** [To-do app design: web, iOS and Android](https://claude.ai/artifact/7iUZCWuKoQ67wizassdQYc). See the row "To-do on Android" with the screens "Android: list", "Android: no tasks", "Android: title refused" and "Android: server down". They use the iPhone app's colours and font (Inter), with Android's status bar, an outlined text field and round buttons. The link opens only for people the design is shared with.
+
 ## Problem
 The to-do list works on the web and on the iPhone. People with an Android phone can't use it.
 
